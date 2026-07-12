@@ -1,2 +1,2 @@
-# LIbrary-Management-System
+# Library-Management-System
 Python Library Management System
